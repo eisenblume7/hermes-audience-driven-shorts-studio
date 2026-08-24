@@ -1,0 +1,6 @@
+{
+  "narration_priority": true,
+  "music": "optional",
+  "sfx": "low_frequency_accent",
+  "tts": "disabled_by_default"
+}

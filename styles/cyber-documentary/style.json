@@ -1,0 +1,10 @@
+{
+  "id": "cyber-documentary",
+  "description": "Technical documentary visual identity for evidence-led Shorts.",
+  "shot_pacing": {"min_seconds": 1.5, "max_seconds": 3.0},
+  "typography": "typography.json",
+  "captions": "captions.json",
+  "transitions": "transitions.json",
+  "motion": "motion.json",
+  "audio": "audio.json"
+}

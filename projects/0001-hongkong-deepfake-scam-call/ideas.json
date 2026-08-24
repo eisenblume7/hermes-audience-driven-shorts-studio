@@ -1,0 +1,192 @@
+{
+  "claims": [
+    {
+      "id": "C01",
+      "claim": "A Hong Kong finance worker sent about US$25 million to fraudsters after a video call with a person presented as the company's CFO.",
+      "status": "partially_verified",
+      "evidence": [
+        {
+          "source_id": "S01",
+          "support": "partial",
+          "evidence_type": "snippet",
+          "location": "legacy URL reference",
+          "notes": "Migrated from legacy URL evidence; inspect exact passage before treating as direct support."
+        }
+      ],
+      "confidence": "medium",
+      "presented_as_fact": true
+    },
+    {
+      "id": "C02",
+      "claim": "Reports described the call as involving deepfake representations of the CFO and apparent colleagues.",
+      "status": "partially_verified",
+      "evidence": [
+        {
+          "source_id": "S01",
+          "support": "partial",
+          "evidence_type": "snippet",
+          "location": "legacy URL reference",
+          "notes": "Migrated from legacy URL evidence; inspect exact passage before treating as direct support."
+        }
+      ],
+      "confidence": "medium",
+      "presented_as_fact": false,
+      "attribution_required": true
+    },
+    {
+      "id": "C03",
+      "claim": "Later follow-up reporting identified the company as Arup.",
+      "status": "partially_verified",
+      "evidence": [
+        {
+          "source_id": "S01",
+          "support": "partial",
+          "evidence_type": "snippet",
+          "location": "legacy URL reference",
+          "notes": "Migrated from legacy URL evidence; inspect exact passage before treating as direct support."
+        }
+      ],
+      "confidence": "medium",
+      "presented_as_fact": false,
+      "attribution_required": true
+    },
+    {
+      "id": "C04",
+      "claim": "The exact software, perpetrators, and whether the call was generated in real time were not established by the inspected sources.",
+      "status": "partially_verified",
+      "evidence": [
+        {
+          "source_id": "S01",
+          "support": "partial",
+          "evidence_type": "snippet",
+          "location": "legacy URL reference",
+          "notes": "Migrated from legacy URL evidence; inspect exact passage before treating as direct support."
+        }
+      ],
+      "confidence": "medium",
+      "presented_as_fact": true
+    }
+  ],
+  "angles": [
+    {
+      "id": "A01",
+      "title": "Everyone on the call looked real",
+      "summary": "A normal-looking video meeting became a multimillion-dollar fraud because visual familiarity was used as proof of identity.",
+      "scores": {
+        "audience_accessibility": 9,
+        "hook_potential": 10,
+        "story_strength": 9,
+        "visual_potential": 10,
+        "international_relevance": 9,
+        "source_strength": 8
+      },
+      "score_reasoning": "Immediate, understandable contradiction; supports a clean visual reconstruction while staying close to the reported incident.",
+      "selected": false
+    },
+    {
+      "id": "A02",
+      "title": "The new scam is a fake meeting, not a fake voice",
+      "summary": "The incident shows how fraud can manufacture an entire social setting around a payment request.",
+      "scores": {
+        "audience_accessibility": 8,
+        "hook_potential": 9,
+        "story_strength": 9,
+        "visual_potential": 9,
+        "international_relevance": 10,
+        "source_strength": 7
+      },
+      "score_reasoning": "Strong broader lesson and international relevance, but requires careful attribution because the technical details are limited.",
+      "selected": true
+    },
+    {
+      "id": "A03",
+      "title": "Why the money moved",
+      "summary": "Focus on trust and internal authority: the apparent CFO and colleagues made the transfer feel routine.",
+      "scores": {
+        "audience_accessibility": 9,
+        "hook_potential": 8,
+        "story_strength": 8,
+        "visual_potential": 8,
+        "international_relevance": 9,
+        "source_strength": 8
+      },
+      "score_reasoning": "Human behavior is easy to follow and avoids overclaiming the technology, though it is less visually surprising than A01.",
+      "selected": false
+    },
+    {
+      "id": "A04",
+      "title": "The detail reports still cannot prove",
+      "summary": "Use the case to separate what was reported from what remains unknown about the deepfake operation.",
+      "scores": {
+        "audience_accessibility": 7,
+        "hook_potential": 7,
+        "story_strength": 8,
+        "visual_potential": 7,
+        "international_relevance": 8,
+        "source_strength": 8
+      },
+      "score_reasoning": "High trustworthiness and useful media literacy, but a less explosive premise for a 25\u201345 second Short.",
+      "selected": false
+    }
+  ],
+  "hooks": [
+    {
+      "id": "H01",
+      "text": "This wasn't a fake voice scam. It was a fake video meeting.",
+      "type": "contradiction",
+      "promise": "Explain how a fabricated meeting led to a multimillion-dollar transfer.",
+      "supported_claim_ids": [
+        "C01",
+        "C02"
+      ],
+      "selected": true
+    },
+    {
+      "id": "H02",
+      "text": "A Hong Kong worker joined a normal-looking meeting\u2014and sent about $25 million.",
+      "type": "outcome",
+      "promise": "Reveal why the meeting looked convincing and how the fraud worked.",
+      "supported_claim_ids": [
+        "C01",
+        "C02"
+      ],
+      "selected": false
+    },
+    {
+      "id": "H03",
+      "text": "The next deepfake scam may not be a phone call. It may be your whole team on screen.",
+      "type": "unexpected_fact",
+      "promise": "Connect the reported case to the broader fake-meeting threat without claiming unverified technical details.",
+      "supported_claim_ids": [
+        "C01",
+        "C02",
+        "C04"
+      ],
+      "selected": false
+    },
+    {
+      "id": "H04",
+      "text": "The CFO on this video call looked real. So did the colleagues around him.",
+      "type": "mystery",
+      "promise": "Reveal that reports described deepfake representations across the meeting.",
+      "supported_claim_ids": [
+        "C01",
+        "C02"
+      ],
+      "selected": false
+    },
+    {
+      "id": "H05",
+      "text": "One video conference convinced an employee to transfer roughly $25 million to criminals.",
+      "type": "reveal",
+      "promise": "Explain the authority and social proof built into the fake meeting.",
+      "supported_claim_ids": [
+        "C01",
+        "C02"
+      ],
+      "selected": false
+    }
+  ],
+  "selected_angle_id": "A02",
+  "selected_hook_id": "H01"
+}

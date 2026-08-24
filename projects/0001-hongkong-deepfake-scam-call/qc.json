@@ -1,0 +1,64 @@
+{
+  "deterministic_qc": {
+    "status": "FAIL",
+    "issues": [
+      "Script uses C01, which is not verified.",
+      "Script uses C02, which is not verified.",
+      "Script uses C01, which is not verified.",
+      "Script uses C03, which is not verified."
+    ],
+    "warnings": [
+      "S01 has no resolved canonical publisher URL.",
+      "S02 has no resolved canonical publisher URL.",
+      "S03 has no resolved canonical publisher URL.",
+      "C01 is only partially verified.",
+      "C02 is only partially verified.",
+      "C03 is only partially verified.",
+      "C04 is only partially verified."
+    ]
+  },
+  "editorial_qc": {
+    "status": "PASS_WITH_WARNINGS",
+    "issues": [],
+    "warnings": [
+      {
+        "scene": "S02",
+        "issue": "Map or licensed Hong Kong visual asset is not yet attached",
+        "recommendation": "Source a licensed map or skyline animation before production"
+      },
+      {
+        "scene": "research",
+        "issue": "Recorded URLs point to the inspected Google News RSS result because publisher pages were inaccessible in this environment",
+        "recommendation": "Replace with direct publisher URLs if they become accessible"
+      }
+    ]
+  },
+  "final_status": "FAIL",
+  "status": "FAIL",
+  "issues": [
+    "Script uses C01, which is not verified.",
+    "Script uses C02, which is not verified.",
+    "Script uses C01, which is not verified.",
+    "Script uses C03, which is not verified."
+  ],
+  "warnings": [
+    "S01 has no resolved canonical publisher URL.",
+    "S02 has no resolved canonical publisher URL.",
+    "S03 has no resolved canonical publisher URL.",
+    "C01 is only partially verified.",
+    "C02 is only partially verified.",
+    "C03 is only partially verified.",
+    "C04 is only partially verified."
+  ],
+  "verification": {
+    "canonical_tests": {
+      "run": true,
+      "passed": 15,
+      "failed": 0
+    },
+    "ad_hoc_verification": {
+      "run": true,
+      "status": "PASS"
+    }
+  }
+}

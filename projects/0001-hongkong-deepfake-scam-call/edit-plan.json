@@ -1,0 +1,43 @@
+{
+  "timeline": [
+    {
+      "scene_id": "S01",
+      "start": 0.0,
+      "duration": 4.5,
+      "layers": ["background", "kinetic_text", "glitch_accent", "narration"]
+    },
+    {
+      "scene_id": "S02",
+      "start": 4.5,
+      "duration": 9.0,
+      "layers": ["map", "fictional_call_ui", "labels", "narration"]
+    },
+    {
+      "scene_id": "S03",
+      "start": 13.5,
+      "duration": 7.5,
+      "layers": ["abstract_call_grid", "identity_diagram", "verification_gap", "narration"]
+    },
+    {
+      "scene_id": "S04",
+      "start": 21.0,
+      "duration": 6.0,
+      "layers": ["checklist", "transfer_arrow", "amount_counter", "narration"]
+    },
+    {
+      "scene_id": "S05",
+      "start": 27.0,
+      "duration": 6.0,
+      "layers": ["source_timeline", "attribution_card", "narration"]
+    },
+    {
+      "scene_id": "S06",
+      "start": 33.0,
+      "duration": 7.8,
+      "layers": ["faded_call_background", "verification_checklist", "end_card", "narration"]
+    }
+  ],
+  "total_duration_estimate": 40.8,
+  "format": "vertical_9x16",
+  "rendering": "not implemented in V0.1"
+}

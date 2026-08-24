@@ -1,0 +1,27 @@
+channel:
+  language: en
+  audience:
+    - US
+    - UK
+    - CA
+    - AU
+
+content:
+  format: youtube_shorts
+  niche:
+    - cybersecurity
+    - cybercrime
+    - scams
+    - AI incidents
+    - internet stories
+
+duration:
+  preferred_min: 25
+  preferred_max: 45
+  narration_wpm: 150
+
+editorial:
+  require_sources: true
+  require_human_approval: true
+  allow_unverified_claims: false
+  mass_production: false

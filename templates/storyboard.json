@@ -1,0 +1,17 @@
+{
+  "scenes": [
+    {
+      "id": "S01",
+      "start_estimate": 0,
+      "end_estimate": 2.1,
+      "narration": "",
+      "visual_purpose": "evidence",
+      "visual_type": "",
+      "visual_description": "",
+      "source_reference": [],
+      "on_screen_text": "",
+      "motion": "",
+      "transition": ""
+    }
+  ]
+}

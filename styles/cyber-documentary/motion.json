@@ -1,0 +1,7 @@
+{
+  "camera": "subtle_push_in",
+  "push_in_intensity": 0.05,
+  "glitch_intensity": 0.03,
+  "map_motion": "marker_then_zoom",
+  "diagram_motion": "sequential_reveal"
+}

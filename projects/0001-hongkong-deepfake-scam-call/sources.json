@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Finance worker pays out $25 million after video call with deepfake \u2018chief financial officer\u2019",
+    "url": "https://news.google.com/rss/search?q=Hong+Kong+deepfake+scam+video+conference&hl=en-US&gl=US&ceid=US:en",
+    "publisher": "CNN (listed in Google News RSS result)",
+    "published_at": "2024-02-04",
+    "source_type": "news_report_via_rss",
+    "retrieved_at": "2026-08-23T23:27:11Z",
+    "id": "S01",
+    "canonical_url": "",
+    "discovery_method": "legacy_import",
+    "retrieval_status": "snippet_only",
+    "is_aggregator": true,
+    "content_verified": false,
+    "notes": "",
+    "source_quality_score": 1
+  },
+  {
+    "title": "Company worker in Hong Kong pays out \u00a320m in deepfake video call scam",
+    "url": "https://news.google.com/rss/search?q=Hong+Kong+deepfake+scam+video+conference&hl=en-US&gl=US&ceid=US:en",
+    "publisher": "The Guardian (listed in Google News RSS result)",
+    "published_at": "2024-02-05",
+    "source_type": "news_report_via_rss",
+    "retrieved_at": "2026-08-23T23:27:11Z",
+    "id": "S02",
+    "canonical_url": "",
+    "discovery_method": "legacy_import",
+    "retrieval_status": "snippet_only",
+    "is_aggregator": true,
+    "content_verified": false,
+    "notes": "",
+    "source_quality_score": 1
+  },
+  {
+    "title": "\u2018This happens more frequently than people realize\u2019: Arup chief on the lessons learned from a $25m deepfake crime",
+    "url": "https://news.google.com/rss/search?q=Hong+Kong+deepfake+scam+video+conference&hl=en-US&gl=US&ceid=US:en",
+    "publisher": "World Economic Forum (listed in Google News RSS result)",
+    "published_at": "2025-02-04",
+    "source_type": "follow_up_news_report_via_rss",
+    "retrieved_at": "2026-08-23T23:27:11Z",
+    "id": "S03",
+    "canonical_url": "",
+    "discovery_method": "legacy_import",
+    "retrieval_status": "snippet_only",
+    "is_aggregator": true,
+    "content_verified": false,
+    "notes": "",
+    "source_quality_score": 1
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "project_id": "0001-hongkong-deepfake-scam-call",
+  "topic": "hongkong deepfake scam call",
+  "category": null,
+  "angle": "The new scam is a fake meeting, not a fake voice",
+  "hook": "This wasn't a fake voice scam. It was a fake video meeting.",
+  "hook_type": "contradiction",
+  "duration": null,
+  "word_count": null,
+  "visual_style": "",
+  "published_at": null,
+  "youtube_video_id": null,
+  "status": "APPROVED",
+  "created_at": "2026-08-23T21:56:41.972859+00:00",
+  "updated_at": "2026-08-24T12:51:17.550587+00:00",
+  "channel": {
+    "channel": {
+      "language": "en",
+      "audience": [
+        "US",
+        "UK",
+        "CA",
+        "AU"
+      ]
+    },
+    "content": {
+      "format": "youtube_shorts",
+      "niche": [
+        "cybersecurity",
+        "cybercrime",
+        "scams",
+        "AI incidents",
+        "internet stories"
+      ]
+    },
+    "duration": {
+      "preferred_min": 25,
+      "preferred_max": 45,
+      "narration_wpm": 150
+    },
+    "editorial": {
+      "require_sources": true,
+      "require_human_approval": true,
+      "allow_unverified_claims": false,
+      "mass_production": false
+    }
+  },
+  "human_approval": {
+    "angle": true,
+    "hook": true,
+    "script": true,
+    "publishing": false
+  },
+  "angle_id": "A02",
+  "hook_id": "H01"
+}

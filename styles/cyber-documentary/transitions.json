@@ -1,0 +1,4 @@
+{
+  "default": "hard_cut",
+  "allowed": ["hard_cut", "digital_dissolve", "impact_cut", "paper_slide", "fade"]
+}

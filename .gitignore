@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Local Remotion install/build artifacts
+engine/remotion/node_modules/
+engine/remotion/dist/
+*.remotion.json
+
+# Generated media and render review artifacts
+projects/*/audio/
+projects/*/renders/
+projects/*/captions/frames/
+projects/*/assets/generated/
+projects/*/assets/processed/
+
+# Local credentials and environment files
+.env
+.env.*
+*.pem
+*.key
